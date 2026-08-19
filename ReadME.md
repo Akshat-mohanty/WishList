@@ -20,3 +20,6 @@ The application is structured into two main areas:
 
 ## Tech Stack
 This full stack project uses Next.js, React, typescript, tailwind css, framer motion, NextAuth.js, Prisma ORM, PostgreSQL and Lucide React.
+
+## Licence and Source Code
+This project is my own self-made project and its source code will never be made public until 2030.
